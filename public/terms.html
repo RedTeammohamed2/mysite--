@@ -1,0 +1,665 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" style="scroll-behavior: smooth;">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>شروط الاستخدام | Stockeaseloop</title>
+
+  <!-- Security Headers -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'nonce-terms-script-001' https://cdn.tailwindcss.com https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://unpkg.com https://cdn.tailwindcss.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https:; frame-ancestors 'none'; base-uri 'self'; form-action 'self'; object-src 'none';">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="geolocation=(), microphone=(), camera=(), payment=(), usb=(), autoplay=(), encrypted-media=(), fullscreen=(), picture-in-picture=()">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Stockeaseloop Team">
+  <link rel="canonical" href="https://stockeaseloop.com/terms.html">
+  
+  <!-- Prevent content sniffing and enable XSS protection -->
+  <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Disable automatic translation to prevent content manipulation -->
+  <meta name="google" content="notranslate">
+  
+  <!-- Security and Privacy oriented meta tags -->
+  <meta name="format-detection" content="telephone=no, date=no, email=no, address=no">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap"
+    rel="stylesheet">
+
+  <script nonce="terms-script-001">
+    tailwind = {
+      config: {
+      }
+    };
+  </script>
+  <script src="https://cdn.tailwindcss.com" defer></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="شروط وأحكام استخدام نظام Stockeaseloop. يرجى قراءة هذه الشروط بعناية قبل استخدام خدماتنا.">
+
+  <style>
+    /* ------------------------------ */
+    /* --- Custom Properties --- */
+    /* ------------------------------ */
+    :root {
+      --brand-blue: #0ea5e9;
+      --brand-dark: #0f172a;
+      --card: #ffffff;
+      --text-primary: #0f172a;
+      --text-secondary: #64748b;
+      --border-color: #e2e8f0;
+      --bg-primary: #ffffff;
+      --bg-secondary: #f8fafc;
+    }
+
+
+    /* ------------------------------ */
+    /* --- Base Styles --- */
+    /* ------------------------------ */
+    html,
+    body {
+      height: 100%;
+    }
+
+    body {
+      font-family: "IBM Plex Sans Arabic", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      transition: background-color 0.3s ease, color 0.3s ease;
+    }
+
+    ::selection {
+      background: var(--brand-blue);
+      color: white;
+    }
+
+    /* ------------------------------ */
+    /* --- SVG Icon System --- */
+    /* ------------------------------ */
+    .icon {
+      width: 1em;
+      height: 1em;
+      fill: currentColor;
+    }
+
+    /* ------------------------------ */
+    /* --- Header & Navigation --- */
+    /* ------------------------------ */
+    #header {
+      background: rgba(255, 255, 255, 0.9);
+      transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    #header.header-hidden {
+      transform: translateY(-100%);
+    }
+
+    #header.scrolled {
+      background: rgba(255, 255, 255, 0.8);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .nav-backdrop {
+      background: rgba(2, 6, 23, 0.45);
+    }
+
+    #mobileMenu {
+      max-height: calc(100vh - 5rem);
+      overflow-y: auto;
+      background-color: var(--bg-primary);
+    }
+
+    /* ------------------------------ */
+    /* --- Accessibility --- */
+    /* ------------------------------ */
+    :focus-visible {
+      outline: 2px solid var(--brand-blue);
+      outline-offset: 2px;
+      border-radius: 0.5rem;
+    }
+
+    /* Form Validation Styles */
+    input:invalid,
+    textarea:invalid {
+      border-color: #ef4444;
+      /* red-500 */
+    }
+
+
+    /* ------------------------------ */
+    /* --- Components & Animations --- */
+    /* ------------------------------ */
+    .mockup-float {
+      transform-origin: center;
+      transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    .mockup-float:hover {
+      transform: translateY(-10px) rotate(-0.5deg) scale(1.02);
+    }
+
+    .pricing-toggle .active {
+      background: linear-gradient(90deg, #06b6d4, #0ea5e9);
+      color: white;
+      box-shadow: 0 4px 12px rgba(6, 182, 212, 0.25);
+    }
+
+    .faq-item {
+      transition: all 0.3s ease;
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease-in-out;
+    }
+
+    .faq-item.active .faq-answer {
+      max-height: 500px;
+    }
+
+    .faq-item.active .faq-icon {
+      transform: rotate(45deg);
+    }
+
+    .stat-number {
+      animation: countUp 0.6s ease forwards;
+    }
+
+    @keyframes countUp {
+      from {
+        opacity: 0;
+        transform: translateY(20px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Gradient Button Hover Effect */
+    .btn-gradient {
+      background-size: 200% 100%;
+      transition: background-position 0.5s ease;
+    }
+
+    .btn-gradient:hover {
+      background-position: 100% 0;
+    }
+
+    /* ------------------------------ */
+    /* --- Responsive Design --- */
+    /* ------------------------------ */
+    @media (max-width: 640px) {
+      h1 {
+        font-size: 2rem;
+        line-height: 2.5rem;
+      }
+
+      h2 {
+        font-size: 1.75rem;
+        line-height: 2.25rem;
+      }
+
+      h3 {
+        font-size: 1.25rem;
+        line-height: 1.75rem;
+      }
+
+      .transform.scale-105 {
+        transform: none !important;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .hero-grid {
+        grid-template-columns: 1fr 520px;
+      }
+    }
+  </style>
+</head>
+
+<body class="antialiased">
+
+  <svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+    <symbol id="icon-store" viewBox="0 0 24 24">
+      <path d="M20 4H4v2h16V4zm1 10v-2l-1-5H4l-1 5v2h1v6h10v-6h4v6h2v-6h1zm-9 4H6v-4h6v4z" />
+    </symbol>
+    <symbol id="icon-rocket" viewBox="0 0 24 24">
+      <path
+        d="M9.19 6.35c-2.04 2.29-3.44 5.58-3.57 5.89L2 10.69l4.05-4.05c.47-.47 1.15-.68 1.81-.55L9.19 6.35zm11.17 6.24c-.3-.13-3.59-1.53-5.89-3.57l-.26-1.33c-.13-.66.08-1.34.55-1.81L18.81 2l1.55 3.62c.12.31-3.17 5.89-3.57 5.89z" />
+      <path
+        d="M17.65 14.81c-2.29-2.04-5.58-3.44-5.89-3.57L13.31 7.62l4.05 4.05c.47.47.68 1.15.55 1.81l-.26 1.33zm-11.3 2.84c.13.3 1.53 3.59 3.57 5.89l1.33.26c.66.13 1.34-.08 1.81-.55L17.11 19.2l-3.62-1.55c-.31-.12-5.89 3.17-5.89 3.57z" />
+    </symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24">
+      <path
+        d="M17.75,4.09L15.22,6.03L16.13,9.09L13.5,7.28L10.87,9.09L11.78,6.03L9.25,4.09L12.44,4L13.5,1L14.56,4L17.75,4.09M21.25,11L19.61,12.25L20.2,14.23L18.5,13.06L16.8,14.23L17.39,12.25L15.75,11L17.81,10.95L18.5,9L19.19,10.95L21.25,11M18.97,15.95C19.8,15.87 20.69,17.05 20.16,17.8C19.84,18.25 19.5,18.67 19.08,19.07C15.17,23 8.84,23 4.94,19.07C1.03,15.17 1.03,8.83 4.94,4.93C5.34,4.53 5.76,4.17 6.21,3.85C6.96,3.32 8.14,4.21 8.06,5.04C7.79,7.9 8.75,10.87 10.95,13.06C13.14,15.26 16.1,16.22 18.97,15.95M17.33,17.97C14.5,17.81 11.7,16.64 9.53,14.5C7.36,12.31 6.2,9.5 6.04,6.68C3.23,9.82 3.34,14.64 6.35,17.66C9.37,20.67 14.19,20.78 17.33,17.97Z" />
+    </symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24">
+      <path
+        d="M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9M12,2L14.39,5.42C13.65,5.15 12.84,5 12,5C11.16,5 10.35,5.15 9.61,5.42L12,2M3.34,7L7.5,6.65C6.9,7.16 6.36,7.78 5.94,8.5C5.5,9.24 5.25,10 5.11,10.79L3.34,7M3.36,17L5.12,13.23C5.26,14 5.53,14.78 5.95,15.5C6.37,16.24 6.91,16.86 7.5,17.37L3.36,17M20.65,7L18.88,10.79C18.74,10 18.47,9.23 18.05,8.5C17.63,7.78 17.1,7.15 16.5,6.64L20.65,7M20.64,17L16.5,17.36C17.09,16.85 17.62,16.22 18.04,15.5C18.46,14.77 18.73,14 18.87,13.21L20.64,17M12,22L9.59,18.56C10.33,18.83 11.14,19 12,19C12.82,19 13.63,18.83 14.37,18.56L12,22Z" />
+    </symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24">
+      <path d="M3,6H21V8H3V6M3,11H21V13H3V11M3,16H21V18H3V16Z" />
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path
+        d="M19,6.41L17.59,5L12,10.59L6.41,5L5,6.41L10.59,12L5,17.59L6.41,19L12,13.41L17.59,19L19,17.59L13.41,12L19,6.41Z" />
+    </symbol>
+    <symbol id="icon-facebook" viewBox="0 0 24 24">
+      <path
+        d="M12 2.04C6.5 2.04 2 6.53 2 12.06C2 17.06 5.66 21.21 10.44 21.96V14.96H7.9V12.06H10.44V9.85C10.44 7.34 11.93 5.96 14.22 5.96C15.31 5.96 16.45 6.15 16.45 6.15V8.62H15.19C13.95 8.62 13.56 9.39 13.56 10.18V12.06H16.34L15.89 14.96H13.56V21.96A10 10 0 0 0 22 12.06C22 6.53 17.5 2.04 12 2.04Z" />
+    </symbol>
+    <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+      <path
+        d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91C2.13 13.66 2.59 15.36 3.45 16.86L2.05 22L7.3 20.62C8.75 21.41 10.38 21.83 12.04 21.83C17.5 21.83 21.95 17.38 21.95 11.92C21.95 9.27 20.92 6.78 19.05 4.91C17.18 3.03 14.69 2 12.04 2M12.05 3.67C14.25 3.67 16.31 4.53 17.87 6.09C19.42 7.65 20.28 9.72 20.28 11.92C20.28 16.46 16.58 20.15 12.04 20.15C10.56 20.15 9.11 19.76 7.85 19L7.55 18.83L4.43 19.65L5.26 16.61L5.06 16.29C4.24 15 3.8 13.47 3.8 11.91C3.81 7.37 7.5 3.67 12.05 3.67M8.53 7.33C8.37 7.33 8.1 7.39 7.87 7.64C7.65 7.89 7 8.5 7 9.71C7 10.93 7.89 12.1 8 12.27C8.14 12.44 9.76 14.94 12.25 16C12.84 16.27 13.3 16.42 13.66 16.53C14.25 16.72 14.79 16.69 15.22 16.63C15.7 16.56 16.68 16.03 16.89 15.45C17.1 14.87 17.1 14.38 17.04 14.27C16.97 14.17 16.81 14.11 16.56 14C16.31 13.86 15.09 13.26 14.87 13.18C14.64 13.1 14.5 13.06 14.31 13.3C14.15 13.55 13.67 14.11 13.53 14.27C13.38 14.44 13.24 14.46 13 14.34C12.74 14.21 11.94 13.95 11 13.11C10.26 12.45 9.77 11.64 9.62 11.39C9.5 11.15 9.61 11 9.73 10.89C9.84 10.78 10 10.6 10.1 10.45C10.23 10.31 10.27 10.2 10.35 10.04C10.43 9.87 10.39 9.73 10.33 9.61C10.27 9.5 9.77 8.26 9.56 7.77C9.36 7.29 9.16 7.35 9 7.34C8.86 7.34 8.7 7.33 8.53 7.33Z" />
+    </symbol>
+    <symbol id="icon-youtube" viewBox="0 0 24 24">
+      <path
+        d="M10,15L15.19,12L10,9V15M21.56,7.17C21.69,7.64 21.78,8.27 21.84,9.07C21.91,9.87 21.94,10.56 21.94,11.16L22,12C22,14.19 21.84,15.8 21.56,16.83C21.31,17.73 20.73,18.31 19.83,18.56C19.36,18.69 18.5,18.78 17.18,18.84C15.88,18.91 14.69,18.94 13.59,18.94L12,19C7.81,19 5.2,18.84 4.17,18.56C3.27,18.31 2.69,17.73 2.44,16.83C2.31,16.36 2.22,15.73 2.16,14.93C2.09,14.13 2.06,13.44 2.06,12.84L2,12C2,9.81 2.16,8.2 2.44,7.17C2.69,6.27 3.27,5.69 4.17,5.44C4.64,5.31 5.5,5.22 6.82,5.16C8.12,5.09 9.31,5.06 10.41,5.06L12,5C16.19,5 18.8,5.16 19.83,5.44C20.73,5.69 21.31,6.27 21.56,7.17Z" />
+    </symbol>
+    <symbol id="icon-instagram" viewBox="0 0 24 24">
+      <path
+        d="M7.8,2H16.2C19.4,2 22,4.6 22,7.8V16.2A5.8,5.8 0 0,1 16.2,22H7.8C4.6,22 2,19.4 2,16.2V7.8A5.8,5.8 0 0,1 7.8,2M7.6,4A3.6,3.6 0 0,0 4,7.6V16.4C4,18.39 5.61,20 7.6,20H16.4A3.6,3.6 0 0,0 20,16.4V7.6C20,5.61 18.39,4 16.4,4H7.6M17.25,5.5A1.25,1.25 0 0,1 18.5,6.75A1.25,1.25 0 0,1 17.25,8A1.25,1.25 0 0,1 16,6.75A1.25,1.25 0 0,1 17.25,5.5M12,7A5,5 0 0,1 17,12A5,5 0 0,1 12,17A5,5 0 0,1 7,12A5,5 0 0,1 12,7M12,9A3,3 0 0,0 9,12A3,3 0 0,0 12,15A3,3 0 0,0 15,12A3,3 0 0,0 12,9Z" />
+    </symbol>
+  </svg>
+
+  <header id="header" class="fixed top-0 inset-x-0 z-50">
+    <div class="container mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16 sm:h-20">
+        <a href="index.html" class="flex items-center gap-2 sm:gap-3 text-xl sm:text-2xl font-extrabold text-slate-900">
+          <span
+            class="bg-gradient-to-r from-sky-400 to-cyan-400 text-white w-10 h-10 flex items-center justify-center rounded-lg shadow-lg text-2xl">
+            <svg class="icon">
+              <use href="#icon-store"></use>
+            </svg>
+          </span>
+          <span class="hidden sm:inline">Stockeaseloop</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6 lg:gap-8" aria-label="القوائم الرئيسية">
+          <a class="text-slate-700 hover:text-sky-500 transition font-semibold" href="index.html#features">المميزات</a>
+          <a class="text-slate-700 hover:text-sky-500 transition font-semibold"
+            href="index.html#how-it-works">الخطوات</a>
+          <a class="text-slate-700 hover:text-sky-500 transition font-semibold" href="index.html#pricing">الأسعار</a>
+          <a class="text-slate-700 hover:text-sky-500 transition font-semibold" href="index.html#faq">الأسئلة
+            المتكررة</a>
+        </nav>
+
+        <div class="flex items-center gap-2 sm:gap-3">
+          <button id="mobileBtn" class="md:hidden p-2 rounded-md text-slate-700 text-2xl" aria-expanded="false"
+            aria-controls="mobileMenu" aria-label="فتح القائمة">
+            <svg class="icon">
+              <use href="#icon-menu"></use>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div id="mobileMenu" class="hidden md:hidden fixed inset-x-0 top-16 sm:top-20 shadow-lg border-t bg-white">
+      <nav class="px-4 py-4 space-y-2">
+        <a href="index.html#features"
+          class="block px-3 py-3 text-slate-700 hover:bg-slate-50 rounded-lg transition font-medium">المميزات</a>
+        <a href="index.html#how-it-works"
+          class="block px-3 py-3 text-slate-700 hover:bg-slate-50 rounded-lg transition font-medium">الخطوات</a>
+        <a href="index.html#pricing"
+          class="block px-3 py-3 text-slate-700 hover:bg-slate-50 rounded-lg transition font-medium">الأسعار</a>
+        <a href="index.html#faq"
+          class="block px-3 py-3 text-slate-700 hover:bg-slate-50 rounded-lg transition font-medium">الأسئلة
+          المتكررة</a>
+        <div class="pt-2 border-t mt-2">
+          <a href="https://wa.me/+201067593832?text=أريد%20بدء%20التجربة%20المجانية%20لنظام%20Stockeaseloop" target="_blank"
+            class="block bg-gradient-to-r from-sky-500 to-cyan-400 text-white text-center rounded-lg py-3 font-semibold">ابدأ
+            تجربتك المجانية</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="pt-24 sm:pt-32 bg-slate-50">
+    <section class="container mx-auto px-4 sm:px-6 pb-16 sm:pb-24">
+      <div class="max-w-4xl mx-auto bg-white p-6 sm:p-10 rounded-2xl shadow-lg border border-slate-100">
+        <div class="text-center border-b border-slate-200 pb-6 mb-8">
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
+            شروط الاستخدام
+          </h1>
+          <p class="mt-3 text-slate-500">
+            آخر تحديث: 19 أغسطس 2025
+          </p>
+        </div>
+
+        <div class="space-y-8 text-base sm:text-lg leading-relaxed text-slate-600">
+          <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-800">1. قبول الشروط</h2>
+            <p>
+              تمثل هذه الشروط والأحكام ("الشروط") اتفاقية ملزمة قانونياً بينك وبين "Stockeaseloop". من خلال الوصول إلى خدماتنا أو
+              استخدامها، فإنك توافق على الالتزام بهذه الشروط. إذا كنت لا توافق على أي جزء من الشروط، فلا يجوز لك استخدام
+              خدماتنا.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-800">2. الحسابات والمسؤوليات</h2>
+            <p>
+              للوصول إلى معظم ميزات "Stockeaseloop"، يجب عليك إنشاء حساب. أنت توافق على:
+            </p>
+            <ul class="list-disc pr-6 space-y-2">
+              <li>تقديم معلومات دقيقة وكاملة وحديثة أثناء عملية التسجيل.</li>
+              <li>الحفاظ على سرية كلمة المرور الخاصة بك وعدم مشاركتها مع أي طرف ثالث.</li>
+              <li>تحمل المسؤولية الكاملة عن جميع الأنشطة التي تحدث تحت حسابك.</li>
+              <li>إخطارنا فوراً بأي استخدام غير مصرح به لحسابك.</li>
+            </ul>
+          </div>
+
+          <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-800">3. الرسوم والمدفوعات</h2>
+            <p>
+              تعتمد الخدمة على نظام الاشتراكات المدفوعة. أنت توافق على دفع جميع الرسوم المطبقة على الباقة التي تختارها.
+              يتم تجديد الاشتراكات تلقائياً ما لم تقم بإلغائها قبل تاريخ التجديد. جميع الرسوم غير قابلة للاسترداد إلا
+              كما هو منصوص عليه صراحة في سياستنا أو كما يقتضي القانون.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-800">4. سياسة الاستخدام المقبول</h2>
+            <p>
+              أنت توافق على عدم استخدام خدمات "Stockeaseloop" في أي نشاط ينتهك القانون أو حقوق الآخرين. يشمل ذلك، على سبيل المثال
+              لا الحصر:
+            </p>
+            <ul class="list-disc pr-6 space-y-2">
+              <li>أي أنشطة غير قانونية أو احتيالية.</li>
+              <li>تحميل أو توزيع أي محتوى ضار أو فيروسات.</li>
+              <li>انتهاك حقوق الملكية الفكرية لأي طرف.</li>
+              <li>إرسال رسائل غير مرغوب فيها (spam).</li>
+              <li>محاولة الوصول غير المصرح به إلى أنظمتنا أو شبكاتنا.</li>
+            </ul>
+          </div>
+
+          <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-800">5. الملكية الفكرية</h2>
+            <p>
+              جميع الحقوق والعناوين والمصالح في خدمة "Stockeaseloop" (باستثناء محتوى المستخدم) هي وستبقى ملكية حصرية لـ "Stockeaseloop".
+              أنت تمتلك جميع البيانات والمحتوى الذي تقوم بتحميله على حسابك ("محتوى المستخدم")، ولكنك تمنحنا ترخيصاً
+              محدوداً لاستخدام هذا المحتوى لغرض وحيد هو تقديم الخدمات لك.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-800">6. إنهاء الخدمة</h2>
+            <p>
+              يحق لنا تعليق أو إنهاء حسابك ووصولك إلى الخدمة وفقاً لتقديرنا الخاص، دون إشعار مسبق، في حالة انتهاكك لهذه
+              الشروط. يمكنك إلغاء حسابك في أي وقت من خلال لوحة التحكم الخاصة بك.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-800">7. إخلاء المسؤولية وتحديد المسؤولية</h2>
+            <p>
+              يتم تقديم الخدمة "كما هي" دون أي ضمانات من أي نوع. لن يكون "Stockeaseloop" مسؤولاً عن أي أضرار غير مباشرة أو عرضية
+              أو خاصة أو تبعية تنشأ عن استخدامك للخدمة أو عدم قدرتك على استخدامها.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-800">8. القانون الحاكم</h2>
+            <p>
+              تخضع هذه الشروط وتُفسر وفقاً لقوانين جمهورية مصر العربية، بغض النظر عن تعارضها مع مبادئ القوانين.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-800">9. التغييرات على الشروط</h2>
+            <p>
+              نحتفظ بالحق في تعديل هذه الشروط في أي وقت. سنخطرك بأي تغييرات عن طريق نشر الشروط المحدثة على موقعنا.
+              استمرار استخدامك للخدمة بعد هذه التغييرات يشكل موافقتك على الشروط الجديدة.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <h2 class="text-2xl font-bold text-slate-800">10. معلومات الاتصال</h2>
+            <p>
+              إذا كان لديك أي أسئلة حول هذه الشروط، يرجى التواصل معنا عبر البريد الإلكتروني: <a
+                href="mailto:stockeaseloop@gmail.com" class="text-sky-500 hover:underline">stockeaseloop@gmail.com</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-slate-800 text-white">
+    <div class="container mx-auto px-4 sm:px-6 py-12 sm:py-16">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 lg:gap-10">
+        <div class="md:col-span-2 lg:col-span-4">
+          <div class="flex items-center gap-3">
+            <div class="bg-white/10 p-3 rounded-md text-2xl text-cyan-200">
+              <svg class="icon">
+                <use href="#icon-store"></use>
+              </svg>
+            </div>
+            <div>
+              <div class="font-bold text-xl">Stockeaseloop</div>
+              <div class="text-slate-300 text-sm">نظام إدارة المتاجر في مصر.</div>
+            </div>
+          </div>
+          <p class="mt-6 text-slate-400 leading-relaxed">مهمتنا نساعد أصحاب المتاجر في مصر بأدوات سهلة وقوية عشان ينجحوا
+            ويكبروا.</p>
+        <div class="flex flex-wrap gap-3 mt-6 text-xl">
+            <a class="w-10 h-10 rounded-full bg-slate-700 hover:bg-blue-600 flex items-center justify-center transition"
+              href="https://www.facebook.com/profile.php?id=61579535467706" target="_blank" rel="noopener noreferrer" aria-label="تابعنا على فيسبوك"><svg class="icon">
+                <use href="#icon-facebook"></use>
+              </svg></a>
+            <a class="w-10 h-10 rounded-full bg-slate-700 hover:bg-green-500 flex items-center justify-center transition"
+              href="https://wa.me/+201067593832" target="_blank" rel="noopener noreferrer" aria-label="تواصل معنا عبر واتساب"><svg class="icon">
+                <use href="#icon-whatsapp"></use>
+              </svg></a>
+            <a class="w-10 h-10 rounded-full bg-slate-700 hover:bg-red-500 flex items-center justify-center transition"
+              href="https://www.youtube.com/@stockeaseloop" target="_blank" rel="noopener noreferrer" aria-label="تابعنا على يوتيوب"><svg class="icon">
+                <use href="#icon-youtube"></use>
+              </svg></a>
+            <a class="w-10 h-10 rounded-full bg-slate-700 hover:bg-purple-600 flex items-center justify-center transition"
+              href="https://www.instagram.com/stockeaseloop/" target="_blank" rel="noopener noreferrer" aria-label="تابعنا على انستجرام"><svg class="icon">
+                <use href="#icon-instagram"></use>
+              </svg></a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h4 class="font-semibold text-lg mb-4">روابط سريعة</h4>
+          <ul class="text-slate-300 space-y-3 text-sm">
+            <li><a href="index.html#features" class="hover:text-sky-400 transition">المميزات</a></li>
+            <li><a href="index.html#pricing" class="hover:text-sky-400 transition">الأسعار</a></li>
+            <li><a href="index.html#faq" class="hover:text-sky-400 transition">الأسئلة المتكررة</a></li>
+          </ul>
+        </div>
+
+        <div class="lg:col-span-2">
+          <h4 class="font-semibold text-lg mb-4">المساعدة</h4>
+          <ul class="text-slate-300 space-y-3 text-sm">
+            <li><a href="privacy-policy.html" class="hover:text-sky-400 transition">سياسة الخصوصية</a></li>
+            <li><a href="terms.html" class="hover:text-sky-400 transition">شروط الاستخدام</a></li>
+          </ul>
+        </div>
+
+        <div class="md:col-span-2 lg:col-span-4">
+          <h4 class="font-semibold text-lg mb-4">النشرة الإخبارية</h4>
+          <p class="text-slate-400 text-sm mb-4">اشترك عشان يوصلك آخر التحديثات والعروض والنصايح.</p>
+          
+          <!-- Newsletter Success Message -->
+          <div id="newsletterSuccess" class="hidden mb-4 p-4 bg-gradient-to-r from-green-50 to-emerald-50 border border-green-200 rounded-lg">
+            <div class="flex items-center space-x-2 rtl:space-x-reverse">
+              <div class="flex-shrink-0">
+                <svg class="w-5 h-5 text-green-500" fill="currentColor" viewBox="0 0 20 20">
+                  <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path>
+                </svg>
+              </div>
+              <div class="text-green-800">
+                <p class="font-semibold text-sm">تم الاشتراك بنجاح! ✨</p>
+                <p class="text-xs text-green-700 mt-1">شكراً لك، هنوصلك آخر التحديثات قريباً</p>
+              </div>
+            </div>
+          </div>
+          
+          <form id="newsletterForm" class="flex flex-col sm:flex-row gap-2" 
+            onsubmit="event.preventDefault(); showNewsletterSuccess(); return false;" 
+            novalidate autocomplete="off">
+            <input
+              id="newsletterEmail"
+              class="flex-1 px-4 py-2.5 rounded-lg text-black bg-white border border-slate-300 focus:ring-2 focus:ring-sky-500 transition"
+              type="email" placeholder="ايميلك" required 
+              pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$" 
+              title="يرجى إدخال عنوان بريد إلكتروني صحيح" 
+              maxlength="100" 
+              autocomplete="email" 
+              autocorrect="off" 
+              autocapitalize="off" 
+              spellcheck="false">
+            <button type="submit" class="px-5 py-2.5 rounded-lg bg-sky-500 hover:bg-sky-600 transition font-semibold whitespace-nowrap">اشترك</button>
+          </form>
+        </div>
+      </div>
+      <div class="border-t border-slate-700 mt-10 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+        <div class="text-center sm:text-right text-slate-400 text-sm">
+          &copy; <span id="year"></span> Stockeaseloop — كل الحقوق محفوظة.
+        </div>
+        <div class="flex flex-wrap justify-center sm:justify-end gap-4 text-sm">
+          <a href="privacy-policy.html" class="text-slate-400 hover:text-white transition">سياسة الخصوصية</a>
+          <a href="terms.html" class="text-slate-400 hover:text-white transition">شروط الاستخدام</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js" defer></script>
+  <script>
+    // نفس كود الجافاسكريبت
+    document.addEventListener('DOMContentLoaded', () => {
+
+      AOS.init({
+        duration: 700,
+        once: true,
+        offset: 80,
+        disable: window.innerWidth < 768
+      });
+
+      initYear();
+      initHeader();
+      initMobileMenu();
+      initSmoothScroll();
+
+      function initYear() {
+        document.getElementById('year').textContent = new Date().getFullYear();
+      }
+      
+      /* ------------------------------ */
+      /* --- Newsletter Success --- */
+      /* ------------------------------ */
+      function showNewsletterSuccess() {
+        const successDiv = document.getElementById('newsletterSuccess');
+        const form = document.getElementById('newsletterForm');
+        const emailInput = document.getElementById('newsletterEmail');
+        
+        // Show success message
+        successDiv.classList.remove('hidden');
+        
+        // Hide form temporarily
+        form.style.opacity = '0.5';
+        form.style.pointerEvents = 'none';
+        
+        // Clear email input
+        emailInput.value = '';
+        
+        // Hide success message and restore form after 4 seconds
+        setTimeout(() => {
+          successDiv.classList.add('hidden');
+          form.style.opacity = '1';
+          form.style.pointerEvents = 'auto';
+        }, 4000);
+      }
+
+      function initHeader() {
+        const header = document.getElementById('header');
+        if (!header) return;
+        let lastScroll = 0;
+        window.addEventListener('scroll', () => {
+          const currentScroll = window.pageYOffset;
+          const isScrolledDown = currentScroll > lastScroll;
+          const isHeaderHidden = header.classList.contains('header-hidden');
+
+          if (currentScroll > 150 && isScrolledDown && !isHeaderHidden) {
+            header.classList.add('header-hidden');
+          } else if ((!isScrolledDown && isHeaderHidden) || currentScroll < 150) {
+            header.classList.remove('header-hidden');
+          }
+
+          header.classList.toggle('scrolled', currentScroll > 40);
+          lastScroll = currentScroll <= 0 ? 0 : currentScroll;
+        });
+      }
+
+      function initMobileMenu() {
+        const mobileBtn = document.getElementById('mobileBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        if (mobileBtn && mobileMenu) {
+          const toggleMenu = () => {
+            const isExpanded = mobileBtn.getAttribute('aria-expanded') === 'true';
+            mobileBtn.setAttribute('aria-expanded', !isExpanded);
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileBtn.querySelector('use');
+            if (icon) {
+              icon.setAttribute('href', !isExpanded ? '#icon-close' : '#icon-menu');
+            }
+          };
+
+          mobileBtn.addEventListener('click', toggleMenu);
+
+          mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+              if (!mobileMenu.classList.contains('hidden')) {
+                toggleMenu();
+              }
+            });
+          });
+        }
+      }
+
+      function initSmoothScroll() {
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+          anchor.addEventListener('click', function (e) {
+            const href = this.getAttribute('href');
+            if (href.length > 1) {
+              e.preventDefault();
+              const target = document.querySelector(href);
+              if (target) {
+                const offset = document.getElementById('header').offsetHeight;
+                window.scrollTo({
+                  top: target.offsetTop - offset,
+                  behavior: 'smooth'
+                });
+              }
+            }
+          });
+        });
+      }
+
+    });
+  </script>
+</body>
+
+</html>
